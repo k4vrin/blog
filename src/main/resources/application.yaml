@@ -1,3 +1,17 @@
 spring:
   application:
     name: blog
+    # Database configuration
+    datasource:
+      url: jdbc:postgresql://localhost:5432/blog
+      username: postgres
+      password: password
+    # JPA configuration
+    jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+      properties:
+        hibernate:
+          format_sql: true
+          dialect: org.hibernate.dialect.PostgreSQLDialect
