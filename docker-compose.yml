@@ -1,9 +1,9 @@
 services:
   db:
-    image: postgres:18.1-trixie
+    image: postgres:latest
     environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: password
+      POSTGRES_USER: kavrin
+      POSTGRES_PASSWORD: changeme
       POSTGRES_DB: blog
     ports:
       - "5432:5432"
@@ -17,7 +17,7 @@ services:
       DB_PASSWORD: password
       DB_NAME: blog
     ports:
-      - "8000:8080"
+      - "8888:8080"
     depends_on:
       - db
     restart: always
